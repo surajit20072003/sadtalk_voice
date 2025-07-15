@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>LipSync Generator</title></head>
+<body>
+  <h2>Generate Avtar Video</h2>
+  <form action="/api/generate/" method="POST" enctype="multipart/form-data">
+    <label>Upload Video: <input type="file" name="video" required></label><br><br>
+    <label>Text: <input type="text" name="text" required></label><br><br>
+    <label>Speaker ID (optional): <input type="text" name="speaker_id"></label><br><br>
+    <button type="submit">Generate</button>
+  </form>
+</body>
+</html>

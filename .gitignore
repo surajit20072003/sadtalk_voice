@@ -1,0 +1,22 @@
+
+# Ignore Python virtual environments
+venv310/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore model checkpoints
+*.pth
+
+# Ignore media files and generated videos
+media/
+*.mp4
+*.wav
+
+# Ignore zip and temp files
+*.zip
+
+# Ignore Django secret files (optional)
+*.sqlite3
+.env
+
